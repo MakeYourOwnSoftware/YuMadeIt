@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Every Body Plays",
+    url: "https://hyeonhoyu.github.io/every-body-plays/",
+    tagline: "Plan PE lessons where every student plays for real",
+    desc: "A simulation game for preservice teachers. As a student teacher, learn about your students from the IEP, family, and adapted PE specialist, plan adaptations with the STEP model, watch the lesson run in a live gym, and get feedback on participation, safety, and belonging. Four weeks of lessons end with a certificate.",
+    category: ["Teacher Prep", "Games"],
+    grades: "Teachers",
+    tags: ["Adapted PE", "Physical education", "Inclusion", "Special education", "IEP", "STEP model", "Simulation"],
+    color: "#E2603B",
+    mark: "EBP",
+    image: "",
+    shot: "2026-11-28"
+  },
+  {
     title: "Brain Break Roulette",
     url: "https://hyeonhoyu.github.io/Brain-Break-Roulette/",
     tagline: "Spin. Move. Learn better.",
