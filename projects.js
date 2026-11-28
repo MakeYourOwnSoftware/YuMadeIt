@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Brain Break Roulette",
+    url: "https://hyeonhoyu.github.io/Brain-Break-Roulette/",
+    tagline: "Spin. Move. Learn better.",
+    desc: "Spin a wheel to pick a quick, no-equipment movement break students can do at or beside their desks. About 80 activities sorted by length and energy level, with a voice coach, timer, class sticker board, and printable cards. Works offline in English, Korean, and Spanish.",
+    category: "Classroom Tools",
+    grades: "K-5",
+    tags: ["Brain break", "Movement", "PE", "SEL", "Classroom management", "Timer", "Spinner"],
+    color: "#E8A800",
+    mark: "BBR",
+    image: "",
+    shot: "2026-11-28"
+  },
+  {
     title: "Easy Score Maker",
     url: "https://hyeonhoyu.github.io/Easy-Score-Maker/",
     tagline: "Tap the keys, hear the notes, print the score",
