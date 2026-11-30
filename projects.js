@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Team Building Pond",
+    url: "https://hyeonhoyu.github.io/teambuilding/",
+    tagline: "Hop into teamwork at Team Building Pond",
+    desc: "Team building games, icebreakers, and challenges for classrooms, clubs, and staff meetings. Filter by age and time or let Pick for me suggest one, then follow the steps, materials, facilitation tip, and debrief question with a built-in timer.",
+    category: "Classroom Tools",
+    grades: "All ages",
+    tags: ["Team building", "Icebreakers", "SEL", "Community", "Staff meetings", "Timer", "Randomizer"],
+    color: "#3BA55C",
+    mark: "TBP",
+    image: "",
+    shot: "2026-11-30"
+  },
+  {
     title: "Every Body Plays",
     url: "https://hyeonhoyu.github.io/every-body-plays/",
     tagline: "Plan PE lessons where every student plays for real",
