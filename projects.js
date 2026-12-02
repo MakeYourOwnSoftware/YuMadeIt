@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Video Feedback Studio",
+    url: "https://hyeonhoyu.github.io/video-feedback-studio/",
+    tagline: "Give time-stamped feedback on student YouTube videos",
+    desc: "Paste a student's YouTube link, pause to add time-stamped comments, and score a rubric as you watch. Export the feedback as a PDF or Word file to share. A free, GoReact-style option with no video uploads.",
+    category: ["Teacher Prep", "Classroom Tools"],
+    grades: "Teachers",
+    tags: ["Video feedback", "YouTube", "Rubric", "Time-stamped comments", "Teaching demo", "PDF", "Word"],
+    color: "#2E86DE",
+    mark: "VFS",
+    image: "",
+    shot: "2026-12-02"
+  },
+  {
     title: "Family Newsletter Studio",
     url: "https://hyeonhoyu.github.io/newsletter-studio/",
     tagline: "Build a classroom newsletter families will read",
