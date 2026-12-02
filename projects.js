@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Family Newsletter Studio",
+    url: "https://hyeonhoyu.github.io/newsletter-studio/",
+    tagline: "Build a classroom newsletter families will read",
+    desc: "Make a family newsletter from text and image blocks you can drag, rearrange, and set side by side. Pick a color theme and easy-to-read fonts, then export to PDF or PNG, print, or copy the text for email. Work saves in the browser, with an optional self-check page for course submission.",
+    category: ["Teacher Prep", "Classroom Tools"],
+    grades: "Teachers",
+    tags: ["Newsletter", "Family communication", "Student teaching", "Practicum", "PDF", "Print", "Templates"],
+    color: "#D9577A",
+    mark: "FNS",
+    image: "",
+    shot: "2026-12-01"
+  },
+  {
     title: "Team Building Pond",
     url: "https://hyeonhoyu.github.io/teambuilding/",
     tagline: "Hop into teamwork at Team Building Pond",
