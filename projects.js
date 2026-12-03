@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Relationship Pond",
+    url: "https://hyeonhoyu.github.io/relationship-pond/",
+    tagline: "Grow real connections in your classroom",
+    desc: "Relationship building activities from trusted education sources, rewritten as step-by-step guides. Filter by grade, time, and class moment or let Pick for me choose, then plan a Welcome, Connect, and Close routine based on CASEL's SEL 3 Signature Practices.",
+    category: "Classroom Tools",
+    grades: "All ages",
+    tags: ["Relationships", "SEL", "Community", "CASEL", "Developmental Relationships", "Routines", "Timer"],
+    color: "#4FA3C7",
+    mark: "RP",
+    image: "",
+    shot: "2026-12-03"
+  },
+  {
     title: "Video Feedback Studio",
     url: "https://hyeonhoyu.github.io/video-feedback-studio/",
     tagline: "Give time-stamped feedback on student YouTube videos",
