@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Whitely Community Guide",
+    url: "https://whitely-community.github.io/whiltely-community-guide/",
+    tagline: "History, places, and people of Muncie's Whitely neighborhood",
+    desc: "An independent guide to Whitely, a historic Black neighborhood on Muncie's northeast side. Explore a timeline from the 1880s gas boom to today, landmarks like Shaffer Chapel and the Roy C. Buley Center, community resources, events, and ways to get involved, with a source for every fact.",
+    category: "Learning",
+    grades: "All ages",
+    tags: ["Muncie", "Whitely", "Local history", "Black history", "Community", "Social studies", "Indiana"],
+    color: "#B5651D",
+    mark: "WCG",
+    image: "",
+    shot: "2026-12-04"
+  },
+  {
     title: "Relationship Pond",
     url: "https://hyeonhoyu.github.io/relationship-pond/",
     tagline: "Grow real connections in your classroom",
