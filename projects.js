@@ -55,7 +55,7 @@ window.FEATURED = [
 window.PROJECTS = [
   {
     title: "Whitely Community Guide",
-    url: "https://whitely-community.github.io/whiltely-community-guide/",
+    url: "https://whitely-community.github.io/guide/",
     tagline: "History, places, and people of Muncie's Whitely neighborhood",
     desc: "An independent guide to Whitely, a historic Black neighborhood on Muncie's northeast side. Explore a timeline from the 1880s gas boom to today, landmarks like Shaffer Chapel and the Roy C. Buley Center, community resources, events, and ways to get involved, with a source for every fact.",
     category: "Learning",
