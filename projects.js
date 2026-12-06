@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Student Teaching Journey",
+    url: "https://bsu-tc.github.io/student-teaching-lab/",
+    tagline: "A virtual practicum where you play Frog Baby, a student teacher",
+    desc: "Walk the halls of Cardinal Creek Elementary as a student teacher. Talk with the principal, your mentor teacher, students, and families, handle recess duty, PLCs, and an IEP meeting, and make choices that fill your Teacher Gauge. Finish with a printable Ready for the Classroom certificate.",
+    category: ["Teacher Prep", "Games"],
+    grades: "Teachers",
+    tags: ["Student teaching", "Practicum", "Simulation", "Preservice teachers", "Frog Baby", "Ball State", "Decision making"],
+    color: "#C8102E",
+    mark: "STJ",
+    image: "",
+    shot: "2026-12-05"
+  },
+  {
     title: "Whitely Community Guide",
     url: "https://whitely-community.github.io/guide/",
     tagline: "History, places, and people of Muncie's Whitely neighborhood",
