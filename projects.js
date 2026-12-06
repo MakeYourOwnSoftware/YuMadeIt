@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Elementary Education Walk",
+    url: "https://bsu-tc.github.io/elementary-education-walk/",
+    tagline: "Walk Ball State's campus with Frog Baby to explore elementary education courses",
+    desc: "Guide Frog Baby through the campus gateway to the Elementary Education department, pick the undergraduate (K-6 teaching major) or graduate (MAE) path, and tap course signs for short descriptions. A See every course list covers both programs, based on the current Ball State catalogs.",
+    category: "Teacher Prep",
+    grades: "All ages",
+    tags: ["Ball State", "Elementary education", "Courses", "Undergraduate", "Graduate", "Frog Baby", "3D", "Advising"],
+    color: "#BA0C2F",
+    mark: "EEW",
+    image: "",
+    shot: "2026-12-05"
+  },
+  {
     title: "Student Teaching Journey",
     url: "https://bsu-tc.github.io/student-teaching-lab/",
     tagline: "A virtual practicum where you play Frog Baby, a student teacher",
