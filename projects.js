@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Office File Editor",
+    url: "https://bsu-tc.github.io/office-file-editor/",
+    tagline: "Edit Word, Excel, and PowerPoint files right in your browser",
+    desc: "Open a .docx, .xlsx, or .pptx file, make quick edits, and save it back in its original format with fonts, colors, images, and tables kept intact. Files stay on your device and are never uploaded, and no Office install is needed.",
+    category: "Classroom Tools",
+    grades: "Teachers",
+    tags: ["Word", "Excel", "PowerPoint", "Office", "Documents", "Editor", "Privacy", "No install"],
+    color: "#2B579A",
+    mark: "OFE",
+    image: "",
+    shot: "2026-12-06"
+  },
+  {
     title: "Elementary Education Walk",
     url: "https://bsu-tc.github.io/elementary-education-walk/",
     tagline: "Walk Ball State's campus with Frog Baby to explore elementary education courses",
