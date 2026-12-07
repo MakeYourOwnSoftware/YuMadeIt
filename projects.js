@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Whistle Playbook",
+    url: "https://hyeonhoyu.github.io/whistle-playbook/",
+    tagline: "Original PE games for K-12",
+    desc: "Original physical education games with court diagrams, standards, \"I can\" statements, and ready-made adaptations. A sister site to Whistle: Rules Made Easy, free for teachers.",
+    category: ["Classroom Tools", "Games"],
+    grades: "K-12",
+    tags: ["PE", "Physical education", "Games", "Lesson ideas", "Standards", "Adaptations"],
+    color: "#E0533D",
+    mark: "WP",
+    image: "",
+    shot: "2026-12-07"
+  },
+  {
     title: "Office File Editor",
     url: "https://bsu-tc.github.io/office-file-editor/",
     tagline: "Edit Word, Excel, and PowerPoint files right in your browser",
