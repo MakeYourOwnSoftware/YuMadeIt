@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Turbo Kart",
+    url: "https://hyeonhoyu.github.io/turbo-kart/",
+    tagline: "A 3D math race powered by right answers",
+    desc: "The kart drives itself while math problems pop up beside the track, and every correct answer fires a turbo boost. Pick a grade from K to 6, race computer rivals solo, or join a teacher-hosted class race with a live map and leaderboard.",
+    category: ["Games", "Learning"],
+    grades: "K-6",
+    tags: ["Math", "Racing", "3D", "Math facts", "Multiplayer", "Class race", "Leaderboard"],
+    color: "#E63946",
+    mark: "TK",
+    image: "",
+    shot: "2026-12-08"
+  },
+  {
     title: "Quiz Kart Grand Prix",
     url: "https://hyeonhoyu.github.io/quiz-kart/",
     tagline: "Race karts by answering quiz questions",
