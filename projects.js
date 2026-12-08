@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Quiz Kart Grand Prix",
+    url: "https://hyeonhoyu.github.io/quiz-kart/",
+    tagline: "Race karts by answering quiz questions",
+    desc: "A kart racing quiz game: correct answers earn a turbo boost and an item, while wrong answers bring a slowing snail. Teachers write their own questions and host a class race that students join.",
+    category: ["Games", "Classroom Tools"],
+    grades: "All ages",
+    tags: ["Quiz", "Racing", "Review game", "Multiplayer", "Custom questions", "Any subject"],
+    color: "#F2A900",
+    mark: "QK",
+    image: "",
+    shot: "2026-12-07"
+  },
+  {
     title: "Whistle Playbook",
     url: "https://hyeonhoyu.github.io/whistle-playbook/",
     tagline: "Original PE games for K-12",
