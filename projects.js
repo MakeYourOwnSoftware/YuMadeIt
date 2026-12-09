@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "AI Use Label Studio",
+    url: "https://hyeonhoyu.github.io/AI-use-facts/",
+    tagline: "Nutrition-facts-style labels for honest AI use disclosure",
+    desc: "Students answer a short guided form about how AI helped with an assignment and get a label to download as a PNG, plus a QR code, a shareable link, and an APA 7 style AI use statement. Nothing is stored on a server, and teaching prompts on authorship are included.",
+    category: ["Classroom Tools", "Teacher Prep"],
+    grades: "All ages",
+    tags: ["AI", "AI disclosure", "Academic integrity", "Authorship", "APA 7", "Digital citizenship", "QR code", "Canvas"],
+    color: "#1D3557",
+    mark: "AI",
+    image: "",
+    shot: "2026-12-09"
+  },
+  {
     title: "Turbo Kart",
     url: "https://hyeonhoyu.github.io/turbo-kart/",
     tagline: "A 3D math race powered by right answers",
