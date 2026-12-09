@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Sound Box Studio",
+    url: "https://hyeonhoyu.github.io/Sound-Box-Studio/",
+    tagline: "Elkonin sound boxes with Frog Baby",
+    desc: "Students hear a word, push Frog Baby into a box for each sound, then match the sounds to letters. Teachers build their own word lists, adjust speaking speed and challenge mode, and share one student link. Sounds come from Phonogram Studio.",
+    category: "Learning",
+    grades: "K-2",
+    tags: ["Phonemic awareness", "Elkonin boxes", "Sound boxes", "Phonics", "Segmenting", "Early literacy", "Reading", "Frog Baby"],
+    color: "#3BA55C",
+    mark: "SB",
+    image: "",
+    shot: "2026-12-09"
+  },
+  {
     title: "Pause & Ponder",
     url: "https://bsu-tc.github.io/Pause-Ponder/",
     tagline: "Interactive video lessons with Frog Baby",
