@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Pause & Ponder",
+    url: "https://bsu-tc.github.io/Pause-Ponder/",
+    tagline: "Interactive video lessons with Frog Baby",
+    desc: "Turn any YouTube video into a lesson that pauses at chosen moments for multiple choice, written, or note questions. Set feedback, second tries, and no skipping ahead, then share one student link. Students need no account, and results come back through Canvas. A free, Edpuzzle-style option.",
+    category: ["Classroom Tools", "Teacher Prep"],
+    grades: "All ages",
+    tags: ["Interactive video", "YouTube", "Questions", "Formative assessment", "Canvas", "Frog Baby", "Edpuzzle alternative"],
+    color: "#2A9D8F",
+    mark: "P&P",
+    image: "",
+    shot: "2026-12-09"
+  },
+  {
     title: "AI Use Label Studio",
     url: "https://hyeonhoyu.github.io/AI-use-facts/",
     tagline: "Nutrition-facts-style labels for honest AI use disclosure",
