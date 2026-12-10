@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Score Player",
+    url: "https://hyeonhoyu.github.io/score-player/",
+    tagline: "Upload sheet music, hear it played",
+    desc: "Upload a photo or PDF of sheet music and AI reads the notes, redraws the score, and plays it back on a lit-up piano keyboard. Give each part its own instrument, like recorder with piano, adjust tempo and looping, add a count-in, and save parts or a piano-only accompaniment as an MP3.",
+    category: ["Classroom Tools", "Teacher Prep"],
+    grades: "All ages",
+    tags: ["Music", "Sheet music", "Playback", "Piano", "Recorder", "Accompaniment", "MP3", "AI"],
+    color: "#2E86AB",
+    mark: "SP",
+    image: "",
+    shot: "2026-12-10"
+  },
+  {
     title: "Decodable Text Maker",
     url: "https://hyeonhoyu.github.io/Decodable-Text-Maker/",
     tagline: "Stories built only from the sounds your readers know",
