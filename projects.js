@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Decodable Text Maker",
+    url: "https://hyeonhoyu.github.io/Decodable-Text-Maker/",
+    tagline: "Stories built only from the sounds your readers know",
+    desc: "Teachers tap the phonograms and heart words their readers have learned, pick a grade, length, and topic, and get a short decodable story with every word checked against those sounds. Add three read-aloud questions, browse the Word Bank, and save favorite texts. Uses a free Gemini API key kept in your browser.",
+    category: "Learning",
+    grades: "K-2",
+    tags: ["Decodable text", "Phonics", "Phonograms", "Heart words", "Early literacy", "Reading", "Science of reading", "AI", "Frog Baby"],
+    color: "#E07A2F",
+    mark: "DT",
+    image: "",
+    shot: "2026-12-09"
+  },
+  {
     title: "Sound Box Studio",
     url: "https://hyeonhoyu.github.io/Sound-Box-Studio/",
     tagline: "Elkonin sound boxes with Frog Baby",
