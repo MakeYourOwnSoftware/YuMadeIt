@@ -54,6 +54,19 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Award Studio",
+    url: "https://bsu-tc.github.io/Award-Studio/",
+    tagline: "Certificates and awards, from kindergarten to college",
+    desc: "Pick awards from a grade-level library or write your own, paste a class list, and make a certificate for every student with your choice of frame, medal, and color. Add a signature and school logo, download as PNG or PDF, or run an awards-night ceremony with a drumroll, name reveal, and confetti. Works in English, Spanish, and Korean, and class lists stay in your browser.",
+    category: "Classroom Tools",
+    grades: "All ages",
+    tags: ["Awards", "Certificates", "Celebration", "Ceremony", "Printable", "PDF", "Class list", "Spanish", "Korean"],
+    color: "#C9A227",
+    mark: "AS",
+    image: "",
+    shot: "2026-12-10"
+  },
+  {
     title: "Score Player",
     url: "https://hyeonhoyu.github.io/score-player/",
     tagline: "Upload sheet music, hear it played",
