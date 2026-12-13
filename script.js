@@ -39,6 +39,12 @@
       '<img src="' + esc(src) + '" alt="Screenshot of ' + esc(p.title) + '" loading="lazy" onerror="this.remove()" />';
   }
 
+  // "More info" link to a tool's guide page. A span (not a link) because the
+  // whole card is already a link; a click handler below opens the guide.
+  function infoLink(p) {
+    return p.guide ? '<span class="info-link" role="link" tabindex="0" data-guide="' + esc(p.guide) + '">More info</span>' : "";
+  }
+
   /* ---------- Featured ---------- */
   var feat = document.getElementById("featured-grid");
   if (feat) {
@@ -52,7 +58,7 @@
             "<h3>" + esc(p.title) + "</h3>" +
             "<p>" + esc(p.desc) + "</p>" +
             '<ul class="checks">' + pts + "</ul>" +
-            '<span class="btn feature-btn">Visit site &rarr;</span>' +
+            '<span class="btn feature-btn">Visit site &rarr;</span>' + infoLink(p) +
           "</div>" +
         "</a>"
       );
@@ -106,7 +112,7 @@
           '<p class="tagline">' + esc(p.tagline) + "</p>" +
           "<p>" + esc(p.desc) + "</p>" +
           '<ul class="tags">' + tags + "</ul>" +
-          '<span class="try">Try it &rarr;</span>' +
+          '<span class="try">Try it &rarr;' + infoLink(p) + "</span>" +
         "</div>" +
       "</a>"
     );
@@ -199,6 +205,15 @@
     var c = chipBox.querySelector('.chip-fav span'); if (c) c.textContent = favCount();
     if (state.cat === FAV) render();
   }
+  /* More info clicks: open the guide page instead of the tool */
+  function onInfo(e) {
+    var b = e.target.closest && e.target.closest(".info-link"); if (!b) return;
+    if (e.type === "keydown" && e.key !== "Enter" && e.key !== " ") return;
+    e.preventDefault(); e.stopPropagation();
+    window.location.href = b.getAttribute("data-guide");
+  }
+  document.addEventListener("click", onInfo, true);
+  document.addEventListener("keydown", onInfo, true);
   document.addEventListener("click", onStar, true);
   document.addEventListener("keydown", onStar, true);
 

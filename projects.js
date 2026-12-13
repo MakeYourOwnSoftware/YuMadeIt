@@ -17,6 +17,8 @@
     image     Optional. Leave "" and a screenshot of the live site is taken
               automatically. Add your own file (e.g. "assets/projects/ant-town.webp")
               only when you want a nicer, hand-picked view.
+    guide     Optional. Link to this tool's guide page in tools/, e.g. "tools/ant-town/".
+              Adds a "More info" link on the card.
     shot      Optional date, e.g. "2026-11-18". After you update a site, change
               this date to get a fresh automatic screenshot.
 
@@ -28,6 +30,7 @@
 window.FEATURED = [
   {
     title: "Wonder Pond",
+    guide: "tools/wonder-pond/",
     url: "https://wonderpond.github.io/",
     tagline: "Where curiosity comes to play",
     desc: "A free K-5 learning game site with minute-long rounds built for big screens and interactive whiteboards. No ads, sign-ups, or installs.",
@@ -39,6 +42,7 @@ window.FEATURED = [
   },
   {
     title: "AI Now",
+    guide: "tools/ai-now/",
     url: "https://hyeonhoyu.github.io/ai-now/",
     tagline: "Thinking together about AI",
     desc: "Sixteen free interactive lecture decks on AI in education and society, across two seasons. Run a deck in the browser and students join from their phones with a QR code, no logins.",
@@ -55,6 +59,7 @@ window.FEATURED = [
 window.PROJECTS = [
   {
     title: "Award Studio",
+    guide: "tools/award-studio/",
     url: "https://bsu-tc.github.io/Award-Studio/",
     tagline: "Certificates and awards, from kindergarten to college",
     desc: "Pick awards from a grade-level library or write your own, paste a class list, and make a certificate for every student with your choice of frame, medal, and color. Add a second signer and a school logo, keep several classes, save your design to reuse next year, and download as PNG or PDF, or run an awards-night ceremony with a drumroll, name reveal, and confetti. Works in eight languages, and class lists stay in your browser.",
@@ -68,6 +73,7 @@ window.PROJECTS = [
   },
   {
     title: "Score Player",
+    guide: "tools/score-player/",
     url: "https://hyeonhoyu.github.io/score-player/",
     tagline: "Upload sheet music, hear it played",
     desc: "Upload a photo or PDF of sheet music and AI reads the notes, redraws the score, and plays it back on a lit-up piano keyboard. Give each part its own instrument, like recorder with piano, adjust tempo and looping, add a count-in, and save parts or a piano-only accompaniment as an MP3.",
@@ -81,6 +87,7 @@ window.PROJECTS = [
   },
   {
     title: "Decodable Text Maker",
+    guide: "tools/decodable-text-maker/",
     url: "https://hyeonhoyu.github.io/Decodable-Text-Maker/",
     tagline: "Stories built only from the sounds your readers know",
     desc: "Teachers tap the phonograms and heart words their readers have learned, pick a grade, length, and topic, and get a short decodable story with every word checked against those sounds. Add three read-aloud questions, browse the Word Bank, and save favorite texts. Uses a free Gemini API key kept in your browser.",
@@ -94,6 +101,7 @@ window.PROJECTS = [
   },
   {
     title: "Sound Box Studio",
+    guide: "tools/sound-box-studio/",
     url: "https://hyeonhoyu.github.io/Sound-Box-Studio/",
     tagline: "Elkonin sound boxes with Frog Baby",
     desc: "Students hear a word, push Frog Baby into a box for each sound, then match the sounds to letters. Teachers build their own word lists, adjust speaking speed and challenge mode, and share one student link. Sounds come from Phonogram Studio.",
@@ -107,6 +115,7 @@ window.PROJECTS = [
   },
   {
     title: "Pause & Ponder",
+    guide: "tools/pause-and-ponder/",
     url: "https://bsu-tc.github.io/Pause-Ponder/",
     tagline: "Interactive video lessons with Frog Baby",
     desc: "Turn any YouTube video into a lesson that pauses at chosen moments for multiple choice, written, or note questions. Set feedback, second tries, and no skipping ahead, then share one student link. Students need no account, and results come back through Canvas. A free, Edpuzzle-style option.",
@@ -120,6 +129,7 @@ window.PROJECTS = [
   },
   {
     title: "AI Use Label Studio",
+    guide: "tools/ai-use-label-studio/",
     url: "https://hyeonhoyu.github.io/AI-use-facts/",
     tagline: "Nutrition-facts-style labels for honest AI use disclosure",
     desc: "Students answer a short guided form about how AI helped with an assignment and get a label to download as a PNG, plus a QR code, a shareable link, and an APA 7 style AI use statement. Nothing is stored on a server, and teaching prompts on authorship are included.",
@@ -250,6 +260,7 @@ window.PROJECTS = [
   },
   {
     title: "Family Newsletter Studio",
+    guide: "tools/family-newsletter-studio/",
     url: "https://hyeonhoyu.github.io/newsletter-studio/",
     tagline: "Build a classroom newsletter families will read",
     desc: "Make a family newsletter from text and image blocks you can drag, rearrange, and set side by side. Pick a color theme and easy-to-read fonts, then export to PDF or PNG, print, or copy the text for email. Work saves in the browser, with an optional self-check page for course submission.",
@@ -263,6 +274,7 @@ window.PROJECTS = [
   },
   {
     title: "Team Building Pond",
+    guide: "tools/team-building-pond/",
     url: "https://hyeonhoyu.github.io/teambuilding/",
     tagline: "Hop into teamwork at Team Building Pond",
     desc: "Team building games, icebreakers, and challenges for classrooms, clubs, and staff meetings. Filter by age and time or let Pick for me suggest one, then follow the steps, materials, facilitation tip, and debrief question with a built-in timer.",
@@ -289,6 +301,7 @@ window.PROJECTS = [
   },
   {
     title: "Brain Break Roulette",
+    guide: "tools/brain-break-roulette/",
     url: "https://hyeonhoyu.github.io/Brain-Break-Roulette/",
     tagline: "Spin. Move. Learn better.",
     desc: "Spin a wheel to pick a quick, no-equipment movement break students can do at or beside their desks. About 80 activities sorted by length and energy level, with a voice coach, timer, class sticker board, and printable cards. Works offline in English, Korean, and Spanish.",
@@ -443,6 +456,7 @@ window.PROJECTS = [
   },
   {
     title: "ClassLive",
+    guide: "tools/classlive/",
     url: "https://hyeonhoyu.github.io/ClassLive/",
     tagline: "Live activities for your class",
     desc: "Run a live word cloud, sticky note board, poll, or anonymous Q&A. Students join with a room code or QR code, with no accounts or apps.",
@@ -516,6 +530,7 @@ window.PROJECTS = [
   },
   {
     title: "Phonogram Studio",
+    guide: "tools/phonogram-studio/",
     url: "https://hyeonhoyu.github.io/Phonogram-Studio/",
     tagline: "Practice phonogram sounds with Frog Baby",
     desc: "Explore and practice phonogram sounds and keywords at an adjustable speed. Teachers can record their own pronunciation.",
@@ -528,6 +543,7 @@ window.PROJECTS = [
   },
   {
     title: "Ant Town",
+    guide: "tools/ant-town/",
     url: "https://hyeonhoyu.github.io/Ant-Town/",
     tagline: "Watch a queen start a brand new colony",
     desc: "An interactive ant farm with a live colony count, life cycle guide, tappable body diagrams, and a quiz. Includes teacher resources.",
@@ -552,6 +568,7 @@ window.PROJECTS = [
   },
   {
     title: "Group Maker",
+    guide: "tools/group-maker/",
     url: "https://hyeonhoyu.github.io/group-maker/",
     tagline: "Groups, timers, stations, and points with Frog Baby",
     desc: "Make groups with a shuffle or spinning wheel, rotate stations, keep score, and set presentation order. Hidden settings let teachers place students.",
