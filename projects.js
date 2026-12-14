@@ -58,6 +58,20 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Both Sides of AI",
+    guide: "tools/both-sides-of-ai/",
+    url: "https://hyeonhoyu.github.io/both-sides-of-ai/",
+    tagline: "AI ethics discussions for college classes, framed as two-sided tensions",
+    desc: "An open teaching collection for college instructors with twelve AI ethics issues framed as tensions between two values. Each comes with warm-up prompts, two timed activities, discipline lenses, facilitator notes, and sources. Collect items into a session kit and copy it as Markdown for your LMS or as a share link. No login or tracking.",
+    category: "Teacher Prep",
+    grades: "College",
+    tags: ["AI", "AI ethics", "AI literacy", "Discussion", "Higher education", "Faculty", "Activities", "Facilitator notes", "LMS", "Canvas", "Open educational resource"],
+    color: "#1E3A6E",
+    mark: "BS",
+    image: "",
+    shot: "2026-12-14"
+  },
+  {
     title: "Award Studio",
     guide: "tools/award-studio/",
     url: "https://bsu-tc.github.io/Award-Studio/",
