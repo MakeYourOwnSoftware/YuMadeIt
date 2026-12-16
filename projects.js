@@ -58,6 +58,20 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "AI Agent Office",
+    guide: "tools/ai-agent-office/",
+    url: "https://hyeonhoyu.github.io/AI-Agent-Office/",
+    tagline: "A 3D office where six AI executives meet on your agenda",
+    desc: "Type an agenda and convene a meeting: six AI executives leave their desks, walk to a 3D meeting room, and their discussion appears as live meeting minutes you can copy. Runs with prewritten demo lines, or with your own free Gemini API key for real discussions. Five camera views and five languages (English, Korean, Spanish, Japanese, Chinese). No login.",
+    category: "Teacher Prep",
+    grades: "Teachers",
+    tags: ["AI", "AI agents", "AI literacy", "3D", "Meeting", "Brainstorm", "Gemini", "Multilingual", "Simulation"],
+    color: "#2D3A8C",
+    mark: "AO",
+    image: "",
+    shot: "2026-12-16"
+  },
+  {
     title: "Both Sides of AI",
     guide: "tools/both-sides-of-ai/",
     url: "https://hyeonhoyu.github.io/both-sides-of-ai/",
