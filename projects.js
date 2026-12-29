@@ -58,6 +58,20 @@ window.FEATURED = [
 // Gallery
 window.PROJECTS = [
   {
+    title: "Tabcraft",
+    guide: "tools/tabcraft/",
+    url: "https://hyeonhoyu.github.io/Tapcraft/",
+    tagline: "Make voices, songs, pictures, and movies in your browser",
+    desc: "Four AI studios in one page. Turn a script into narration in 31 languages or in your own voice, write lyrics and get a full song, describe a scene and pick a picture style, then join it all into one captioned video. The AI runs on your own computer, so there is no account, key, or usage limit. Songs and pictures need a powerful computer with Chrome or Edge.",
+    category: ["Teacher Prep", "Classroom Tools"],
+    grades: "Teachers",
+    tags: ["AI", "Text to speech", "Narration", "Voice", "Song maker", "Music", "Image maker", "Video maker", "Storytelling", "Captions", "Multilingual"],
+    color: "#D9532F",
+    mark: "TC",
+    image: "",
+    shot: "2026-12-29"
+  },
+  {
     title: "AI Agent Office",
     guide: "tools/ai-agent-office/",
     url: "https://hyeonhoyu.github.io/AI-Agent-Office/",
